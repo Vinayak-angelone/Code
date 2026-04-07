@@ -51,3 +51,4 @@ FROM (
     AND
     UNIX_TIMESTAMP('2025-12-31 23:59:59')
 ) t;
+reset commit
