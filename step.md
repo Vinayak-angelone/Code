@@ -1,3 +1,4 @@
+reset 
 SELECT
   COUNT(*) AS total_transactions,
 
